@@ -43,3 +43,7 @@ PRODUCT_COPY_FILES += \
 
 # Inherit from nile-common
 $(call inherit-product, device/sony/nile-common/nile.mk)
+
+# Open modem switching (CustomizationSelector + stock *_tar.mbn configs)
+# (NILE_MODEM_DEFAULT_CONFIG is set in BoardConfig.mk)
+$(call inherit-product, device/sony/nile-common/modem/modem.mk)

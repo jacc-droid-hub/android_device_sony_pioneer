@@ -6,3 +6,8 @@ ro.semc.version.sw=1311-2845
 ro.semc.version.sw_revision=50.2.A.3.22
 ro.semc.version.sw_type=user
 ro.semc.version.sw_variant=GLOBAL-A1
+
+# XperiaParts: Ultra Dim through the WLED full-scale current (fs-curr-ua is 20000 in the DT)
+ro.vendor.xperiaparts.ultradim.node=/sys/class/leds/wled/fs_curr_ua
+vendor.ultra_dim.default=20000
+vendor.ultra_dim.low=5000
