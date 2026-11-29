@@ -39,7 +39,8 @@ PRODUCT_PACKAGES += \
 # Stock Sony camera (the apps come from vendor/sony/pioneer)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/config/permissions/privapp-permissions-sony-camera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-sony-camera.xml \
-    $(LOCAL_PATH)/config/permissions/sony-camera-default-permissions.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/sony-camera-default-permissions.xml
+    $(LOCAL_PATH)/config/permissions/sony-camera-default-permissions.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/sony-camera-default-permissions.xml \
+    $(LOCAL_PATH)/config/sysconfig/sony-camera-sysconfig.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/sony-camera-sysconfig.xml
 
 # NFC
 PRODUCT_COPY_FILES += \
