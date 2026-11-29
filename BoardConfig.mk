@@ -19,6 +19,9 @@
 
 DEVICE_PATH := device/sony/pioneer
 
+# Display: 360 dpi = 480 dp across the 1080 px panel
+TARGET_SCREEN_DENSITY := 360
+
 # HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
